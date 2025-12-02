@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Instagram Login Demo</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #fafafa;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .box {
+            background: white;
+            padding: 40px;
+            border: 1px solid #ddd;
+            width: 300px;
+            text-align: center;
+            border-radius: 10px;
+        }
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 5px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        button {
+            width: 100%;
+            padding: 10px;
+            background: #3897f0;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            margin-top: 10px;
+            font-size: 15px;
+        }
+        .note {
+            margin-top: 20px;
+            color: red;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <h2>Instagram (Demo)</h2>
+    <input id="user" placeholder="Phone number, username, or email">
+    <input id="pass" placeholder="Password" type="password">
+    <button onclick="store()">Log In (Demo)</button>
+
+    <p class="note">
+        ⚠️ Educational demo only — not a real login.
+    </p>
+</div>
+
+<script>
+function store() {
+    let u = document.getElementById("user").value;
+    let p = document.getElementById("pass").value;
+
+    console.log("DEMO ONLY — Captured Username:", u);
+    console.log("DEMO ONLY — Captured Password:", p);
+
+    alert("Demo complete. Open browser console to see captured data.");
+}
+</script>
+
+</body>
+</html>
